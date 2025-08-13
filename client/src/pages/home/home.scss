@@ -1,0 +1,225 @@
+.home-page {
+  width: 100%;
+  overflow-x: hidden;
+
+  .webName {
+    text-align: center;
+    font-size: 1.7rem;
+    // font-weight: bold;
+    padding: 1.5rem 0;
+    background: #D62828;
+  }
+
+  /* HERO SECTION */
+  .hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3rem 5%;
+    gap: 2rem;
+    flex-wrap: wrap;
+
+    .hero-text {
+      flex: 1;
+      h1 {
+        font-size: 1.8rem;
+        margin-bottom: 1rem;
+      }
+      p {
+        font-size: 1rem;
+        line-height: 20px;
+        margin-bottom: 1.5rem;
+        color: #8d8b8b;
+      }
+    }
+
+    .hero-img {
+      flex: 1;
+      img {
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+        border-radius: 10px;
+      }
+    }
+  }
+
+  /* ABOUT SECTION */
+  .about {
+    padding: 3rem 5%;
+    background: #fafafa;
+    .about-inner {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+      h2 {
+        margin-bottom: 1rem;
+        font-size: 30px;
+        color: #D62828;
+      }
+      p {
+        margin-bottom: 1rem;
+        line-height: 23px;
+        color: #8d8b8b;
+      }
+    }
+  }
+
+  /* SPECIALS */
+  .specials {
+    padding: 3rem 5%;
+    h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 30px;
+    }
+    .specials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+
+      .special-card {
+        background: #fff;
+        border-radius: 10px;
+        padding: 1rem;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        text-align: center;
+
+.price {
+    color: #D62828;
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+        .special-img {
+          height: 200px;
+          overflow: hidden;
+          border-radius: 10px;
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+          }
+        }
+        h3 {
+          margin: 1rem 0 0.5rem;
+        }
+        p {
+          font-size: 0.95rem;
+          line-height: 22px;
+          color: #444;
+        }
+      }
+    }
+  }
+
+  /* CHEF SECTION */
+  .chef {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3rem 5%;
+    gap: 2rem;
+    flex-wrap: wrap;
+    padding-top: 0;
+
+    .chef-text {
+      flex: 1;
+      line-height: 22px;
+
+p {
+    color: #222;
+}
+
+      h2 {
+        margin-bottom: 15px;
+      }
+    }
+    .chef-img {
+      flex: 1;
+      img {
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+        object-position: top;
+        border-radius: 10px;
+      }
+    }
+  }
+
+  /* TESTIMONIALS */
+  .testimonials {
+    padding: 3rem 5%;
+    background: #fafafa;
+    h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      .testimonial-card {
+        background: #fff;
+        padding: 1.5rem;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        p {
+          margin-bottom: 1rem;
+        }
+        span {
+          font-weight: bold;
+        }
+      }
+    }
+  }
+
+  /* CTA SECTION */
+  .cta {
+    text-align: center;
+    padding: 3rem 5%;
+    h2 {
+      margin-bottom: 1rem;
+    }
+    p {
+      margin-bottom: 1.5rem;
+    }
+  }
+
+  /* BUTTONS */
+  .primary-btn {
+    background: #D62828;
+    color: #fff;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    &:hover {
+      opacity: 0.9;
+    }
+  }
+  .secondary-btn {
+    background: transparent;
+    color: #D62828;
+    border: 2px solid #D62828;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    transition: all 0.2s linear;
+    cursor: pointer;
+    &:hover {
+background-color: #D62828;
+color: white;
+
+    }
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero,
+  .chef {
+    flex-direction: column;
+    text-align: center;
+  }
+}
